@@ -1,15 +1,44 @@
-body {background-image: url("../imagenes/celeste.jpg");
-background-attachment: fixed; background-position: center;}
+@import url('https://fonts.googleapis.com/css2?family=Exile&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
+
+
 
 header {display:flex;
         justify-content: space-around;
         align-items: center;
         flex-wrap: wrap;
+
+
+
 }
 
-.redes { width: 80px;
-        height: 80px;
-      }
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+
+.ubi {
+  width: 100%;
+  max-width: 600px;
+  height: 350px;
+  border-radius: 8px;
+}
+
+
+.sociales {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.redes {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
 
 .logo {border-radius: 50%;
       width: 80px;
@@ -21,9 +50,6 @@ footer { display: flex;
   align-items: center;
   flex-wrap: wrap;
 }
-
-.ubi {width: 500px;
-      height: 450px;}
 
 nav {background-color: #3495C9;
      display: flex;
@@ -41,23 +67,46 @@ a {color: black;
     0 0 20px #ffffff,
     0 0 30px #ffffff,
     2px 4px 8px rgba(0, 0, 0, 0.2);
-
-letter-spacing: 2px;}
-
-h1 {color: #021703;  background-color: #3495C9
+letter-spacing: 2px;
+font-family: "Exile", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
-h3 {color: white;}
+h1 {color: #021703;  background-color: #3495C9}
+
+h2 {
+  font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3 {color: white;
+  font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
 
 .verde {color: #021703;
   background-color: #3495C9;
-  text-decoration: underline;}
+  text-decoration: underline;
+  font-family: "Exile", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
 
   .azul  {color: #021703;
     background-color: #3495C9;
-    text-decoration: underline;}
+    text-decoration: underline;
+    font-family: "Exile", system-ui;
+      font-weight: 400;
+      font-style: normal;
+  }
 
  li {color: black;
+   font-family: "Chewy", system-ui;
+     font-weight: 400;
+     font-style: normal;
    }
 
  .titulo-nube {
@@ -65,12 +114,81 @@ h3 {color: white;}
             font-weight: bold;
             color: #ffffff;
 
-
-            text-shadow:
-                0 0 10px #ffffff,
-                0 0 20px #ffffff,
-                0 0 30px #ffffff,
-                2px 4px 8px rgba(0, 0, 0, 0.2);
-
             letter-spacing: 2px;
+            font-family: "Exile", system-ui;
+    font-weight: 400;
+    font-style: normal;
         }
+
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.contenedor-principal {
+  display: flex;
+  gap: 15px;
+  max-width: 1000px;
+  padding: 10px;
+}
+.seccion-primcipal {
+  display: flex;
+  flex-direction: column;
+  flex: 7;
+  gap: 15px;
+
+  padding: 15px;
+}
+.ingredientes {
+
+  min-height: 150px;
+  padding: 10px;
+}
+.preparacion {
+
+  min-height: 120px;
+  padding: 10px;
+}
+.contenedor-fotos {
+  display: flex;
+  gap: 15px;
+}
+.foto {
+  flex: 1;
+
+  min-height: 80px;
+  padding: 10px;
+}
+.barra-lateral {
+  display: flex;
+
+  gap: 15px;
+
+  padding: 15px;
+}
+.videos {
+
+  min-height: 100px;
+  padding: 10px
+}
+h5 {
+  font-family: "Mogra", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+.btn-flotante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3495C9;
+  color: #FFFFFF;
+  cursor: pointer;
+  font-family: "Exile", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
