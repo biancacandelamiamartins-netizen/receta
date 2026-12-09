@@ -1,56 +1,97 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <meta name="wiewport " content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Empanadas chilenas</title>
     <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./js/script.js" defer></script>
   </head>
   <body>
 
-    <header>
-      <img class="logo" src="./imagenes/empanada-mascota.jpg" alt="">
-      <h1>empanadas chilenas</h1>
+    <header id="header">
+      <img class="logo" src="./imagenes/empanada-mascota.jpg" alt="Logo empanadas chilenas">
+      <h1 class="titulo-nube">empanadas chilenas</h1>
 
       <div class="sociales">
-    <a href="https://www.facebook.com" target="_blank">
-        <img class="redes" src="./imagenes/facebook2" alt="Facebook">
-    </a>
-    <a href="https://www.instagram.com" target="_blank">
-        <img class="redes" src="./imagenes/instagram2.jpg" alt="Instagram">
-    </a>
-    <a href="https://www.youtube.com" target="_blank">
-        <img class="redes" src="./imagenes/youtube" alt="YouTube">
-    </a>
-</div>
-
+        <a href="https://www.facebook.com" target="_blank">
+          <img class="redes" src="./imagenes/facebook2" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img class="redes" src="./imagenes/instagram2.jpg" alt="Instagram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img class="redes" src="./imagenes/youtube" alt="YouTube">
+        </a>
+      </div>
     </header>
 
     <nav>
+      <a href="index.html">inicio</a>
       <a target="_blank" href="https://youtu.be/LqxJBYADqIo?si=ZFCgImfIim5tJ8sC">video de receta</a>
-
-       <a target="_blank" href="index.html"><button type="button" name="button">contactos</button> </a>
-
-    <a target="_blank" href="https://www.youtube.com/embed/94yldbF4AAg?si=_sFTFE8BmYQTXq3Z"> <img src="./imagenes/empanadita.jpg" style="width: 100%; max-width: 30px;" alt=""> </a>
-
+      <a target="_blank" button onclick="Cambiarfondo1()" type="button" name="button">fondo claro</button> </a>
+      <a target="_blank" button onclick="Cambiarfondo2()" type="button" name="button">fondo oscuro</button> </a>
+      <a href="#footer">ir a la ubicacion</a>
+      </a>
     </nav>
 
+    <main style="max-width: 900px; margin: 30px auto; padding: 20px;">
+      <section>
+        <h2>Contacto</h2>
+        <p>¿Tenés dudas con la receta de las empanadas, el pino o el tiempo de horno? Escribinos por acá.</p>
+
+        <form id="form-contacto" class="cuestionario-contacto" onsubmit="enviarFormulario(event)" style="display: flex; flex-direction: column; gap: 12px; margin-top: 15px;">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required style="padding: 8px; border-radius: 6px;">
+
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" placeholder="tunombre@correo.com" required style="padding: 8px; border-radius: 6px;">
+
+          <label for="motivo">Motivo de consulta:</label>
+          <select id="motivo" name="motivo" style="padding: 8px; border-radius: 6px;">
+            <option value="duda-receta">Duda sobre la preparación</option>
+            <option value="sugerencia">Sugerencia de receta</option>
+            <option value="otro">Otra consulta</option>
+          </select>
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu consulta o sugerencia..." required style="padding: 8px; border-radius: 6px;"></textarea>
+
+          <button type="submit" style="padding: 10px 16px; border-radius: 8px; cursor: pointer; width: fit-content;">
+            Enviar mensaje
+          </button>
+        </form>
+      </section>
+
+      <hr style="margin: 30px 0;">
+
+      <section>
+        <h3>Respuestas rápidas</h3>
+        <ul>
+          <li><strong>¿Se puede preparar el relleno el día anterior?</strong> Sí, dejar reposar el pino ayuda a que se asienten los sabores.</li>
+          <li><strong>¿A qué temperatura van al horno?</strong> A 180 °C durante unos 15 a 20 minutos hasta dorar.</li>
+          <li><strong>Correo directo:</strong> biancacandelamiamartins@gmail.com</li>
+        </ul>
+      </section>
+    </main>
+
     <footer id="footer">
-    <iframe class="ubi" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d40089.22057167203!2d-70.31874753686841!3d-27.362610535248965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sar!4v1790557700655!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <iframe class="ubi" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d40089.22057167203!2d-70.31874753686841!3d-27.362610535248965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sar!4v1790557700655!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-    <div class="sociales">
-    <a href="https://www.facebook.com" target="_blank">
-        <img class="redes" src="./imagenes/facebook2" alt="Facebook">
-    </a>
-    <a href="https://www.instagram.com" target="_blank">
-        <img class="redes" src="./imagenes/instagram2.jpg" alt="Instagram">
-    </a>
-    <a href="https://www.youtube.com" target="_blank">
-        <img class="redes" src="./imagenes/youtube" alt="YouTube">
-    </a>
-</div>
-    <h2>web master pixel @pixel22</h2>
+      <div class="sociales">
+        <a href="https://www.facebook.com" target="_blank">
+          <img class="redes" src="./imagenes/facebook2" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img class="redes" src="./imagenes/instagram2.jpg" alt="Instagram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img class="redes" src="./imagenes/youtube" alt="YouTube">
+        </a>
+      </div>
 
+      <h2>web master: bianca @martins bianca</h2>
+      <button type="button" class="btn-flotante" onclick="mostrarCreador()">Datos del creador</button>
     </footer>
 
   </body>

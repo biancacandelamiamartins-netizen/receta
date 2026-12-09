@@ -8,9 +8,51 @@ header {display:flex;
         justify-content: space-around;
         align-items: center;
         flex-wrap: wrap;
+}
+
+body {
+  background-image: url("../imagenes/celeste.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+body.fondo-claro {
+  background-image: url("../imagenes/celeste.jpg");
+  color: black;
+}
+
+body.modo-oscuro {
+  background-image:
+    linear-gradient(rgba(10, 37, 64, 0.88), rgba(10, 37, 64, 0.88)),
+    url("../imagenes/celeste.jpg");
+  color: white;
+}
 
 
+body.modo-oscuro h1,
+body.modo-oscuro h2,
+body.modo-oscuro h3,
+body.modo-oscuro h5,
+body.modo-oscuro h6,
+body.modo-oscuro li,
+body.modo-oscuro a,
+body.modo-oscuro span {
+  color: white;
+}
 
+
+body.fondo-claro h1,
+body.fondo-claro h2,
+body.fondo-claro h3,
+body.fondo-claro h5,
+body.fondo-claro h6,
+body.fondo-claro li,
+body.fondo-claro a,
+body.fondo-claro span {
+  color: black;
 }
 
 .card-img-top {
@@ -55,7 +97,11 @@ nav {background-color: #3495C9;
      display: flex;
      justify-content: space-around;
      align-items: center;
-     margin-top: 50px;
+     margin-top: 20px;
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+     background-color: #3495C9;
    }
 
    button:hover {background-color: grey;
@@ -166,11 +212,24 @@ h3 {color: white;
 
   padding: 15px;
 }
-.videos {
+.video-responsive {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
 
-  min-height: 100px;
-  padding: 10px
 }
+
+.video-responsive iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
 h5 {
   font-family: "Mogra", system-ui;
   font-weight: 400;
@@ -191,4 +250,20 @@ h5 {
   font-family: "Exile", system-ui;
     font-weight: 400;
     font-style: normal;
+}
+.cuestionario-contacto,
+.cuestionario-contacto label,
+.cuestionario-contacto input,
+.cuestionario-contacto select,
+.cuestionario-contacto textarea {
+  color: black;
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body.modo-oscuro .cuestionario-contacto,
+body.modo-oscuro .cuestionario-contacto label {
+  color: white;
 }
